@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokemon</title>
+    <link rel="stylesheet" href="index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1>Pokemon</h1>
+
+    <div>
+      <input
+        type="text"
+        id="pokemonInput"
+        placeholder="Enter Name or ID"
+      />
+      <button id="buscarBtn">Search Pokémon</button>
+    </div>
+
+    <!-- Imagen principal del Pokémon -->
+    <!-- Sprites en fila -->
+    <div id="pokemon-sprites">
+      <img
+        id="sprite-front"
+        class="pokemon-sprite"
+        src=""
+        alt="Pokemon Sprite Front"
+        width="250px"
+      />
+    </div>
+
+    <div id="pokemon-characteristics">
+      <p id="pokemon-name"></p>
+      <p id="pokemon-id"></p>
+      <p id="pokemon-type"></p>
+    </div>
+
+    <div id="pokemon-stats">
+      <ul id="stats"></ul>
+    </div>
+
+    <div class="audio">
+      <audio controls id="ruido">
+        <source src="" type="audio/mpeg" />
+        Tu navegador no soporta el audio, cambia de navegador.
+      </audio>
+    </div>
+
+    <script src="pokemon.js"></script>
+  </body>
+</html>

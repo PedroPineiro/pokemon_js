@@ -1,0 +1,113 @@
+/* Fuente retro y estilo base */
+body {
+  font-family: "Press Start 2P", cursive;
+  background: linear-gradient(135deg, #ff0000, #ffcc00);
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Título */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-shadow: 3px 3px #000;
+}
+
+/* Input y botón */
+div input,
+div button {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  margin: 5px;
+  outline: none;
+}
+
+#pokemonInput {
+  width: 220px;
+}
+
+#buscarBtn {
+  background: #0075be;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#buscarBtn:hover {
+  background: #ffcc00;
+  color: #000;
+}
+
+/* Contenedor de sprite */
+#pokemon-sprites {
+  margin: 20px auto;
+  background: #fff;
+  border: 3px solid #000;
+  border-radius: 12px;
+  width: 250px;
+  padding: 10px;
+}
+
+.pokemon-sprite {
+  display: block;
+  margin: 0 auto;
+  image-rendering: pixelated; /* efecto retro */
+}
+
+/* Características */
+#pokemon-characteristics {
+  margin: 20px auto;
+  background: #fff;
+  color: #000;
+  border: 3px solid #000;
+  border-radius: 12px;
+  width: 280px;
+  padding: 15px;
+}
+
+#pokemon-characteristics p {
+  margin: 5px 0;
+}
+
+/* Stats */
+#pokemon-stats {
+  margin: 20px auto;
+  background: #fff;
+  color: #000;
+  border: 3px solid #000;
+  border-radius: 12px;
+  width: 320px;
+  padding: 15px;
+  text-align: left;
+}
+
+#pokemon-stats ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#pokemon-stats li {
+  margin: 6px 0;
+  padding: 4px 6px;
+  background: #ffcc00;
+  border: 2px solid #000;
+  border-radius: 6px;
+}
+
+/* Audio */
+.audio {
+  margin-top: 25px;
+}
+
+audio {
+  border: 2px solid #000;
+  border-radius: 12px;
+  background: #fff;
+  padding: 5px;
+}

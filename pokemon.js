@@ -47,14 +47,23 @@ btn.addEventListener("click", () => {
             if (spriteFront) spriteFront.src = (data.sprites && data.sprites.front_default) ? data.sprites.front_default : '';
 
             // Audio (cries)
-            if (criesUrl) {
-                sourceEl.src = criesUrl;
-                sourceEl.type = 'audio/ogg'; // o 'audio/mpeg' según lo que devuelva
-                audioEl.load();
+            const criesUrl = data.cries.latest
+            if (data.cries.latest) {
+                if (sourceEl) {
+                    sourceEl.src = criesUrl;
+                    sourceEl.type = criesUrl.toLowerCase().endsWith('.ogg') ? 'audio/ogg' : 'audio/mpeg';
+                    audioEl.load();
+                } else {
+                    audioEl.src = criesUrl;
+                    audioEl.load();
+                }
                 console.log('Audio cargado:', criesUrl);
             } else {
-                sourceEl.src = '';
-                audioEl.load();
+                if (sourceEl) sourceEl.src = '';
+                if (audioEl) {
+                    audioEl.removeAttribute('src');
+                    audioEl.load();
+                }
             }
 
         })
